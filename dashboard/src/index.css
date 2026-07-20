@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-base: #d8dee6;
+  --bg-panel: #f4f6f8;
+  --bg-panel-deep: #e9eef3;
+  --bg-header: #1c2836;
+  --bg-steel: linear-gradient(160deg, #cfd6df 0%, #e4e9ef 45%, #d2d9e2 100%);
+  --border: #a8b3c0;
+  --border-strong: #6d7a8a;
+  --text: #1a2430;
+  --text-muted: #5a6778;
+  --text-on-dark: #e8eef5;
+  --accent: #0a7a72;
+  --accent-soft: #d4efec;
+  --pass: #1f8a4c;
+  --pass-soft: #d8f0e3;
+  --reject: #c0392b;
+  --reject-soft: #f8e0dd;
+  --review: #c47a12;
+  --review-soft: #fcefd8;
+  --warn: #d4a017;
+  --offline: #7a8491;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.55) inset, 0 2px 8px rgba(28, 40, 54, 0.08);
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Source Sans 3', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --radius: 2px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg-steel);
+  background-attachment: fixed;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes flash-scan {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes board-glow-pass {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(31, 138, 76, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 12px 2px rgba(31, 138, 76, 0.45);
+  }
+}
+
+@keyframes board-glow-reject {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(192, 57, 43, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 12px 2px rgba(192, 57, 43, 0.45);
+  }
+}
+
+@keyframes board-glow-review {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(196, 122, 18, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 12px 2px rgba(196, 122, 18, 0.45);
+  }
+}
+
+@keyframes fade-slide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes servo-swing {
+  0% {
+    transform: rotate(0deg);
+  }
+  40% {
+    transform: rotate(-42deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes camera-flash {
+  0%,
+  70%,
+  100% {
+    opacity: 0;
+  }
+  75%,
+  85% {
+    opacity: 0.85;
+  }
+}
